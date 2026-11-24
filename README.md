@@ -287,20 +287,35 @@ git config --global rerere.autoupdate true
 
 ## 📂 Структура репозитория
 
+| Путь | Что внутри |
+|---|---|
+| [`README.md`](README.md) | Этот файл — главная точка входа |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Руководство для контрибьюторов |
+| [`LICENSE`](LICENSE) | Лицензия CC BY-SA 4.0 |
+| [`docs/`](docs/README.md) | 📚 Вся подробная документация |
+| [`docs/guides/`](docs/guides/README.md) | 📘 Пошаговые руководства по задачам |
+| [`docs/tutorials/`](docs/tutorials/README.md) | 🎓 Учебные курсы «с нуля» и «для команд» |
+| [`docs/reference/`](docs/reference/README.md) | 📖 Справочник по командам |
+| [`docs/workflows/`](docs/workflows/README.md) | 🔄 Рабочие процессы: GitHub Flow, Trunk-based, Git Flow |
+| [`examples/`](examples/README.md) | 💡 Готовые сценарии: первый репозиторий, хотфикс, recovery, worktree |
+
+### Дерево
+
 ```text
 .
-├── README.md                 # Этот файл — главная точка входа
-├── CONTRIBUTING.md           # Руководство для контрибьюторов
-├── LICENSE                   # Лицензия (CC BY-SA 4.0)
+├── README.md                 # Главная точка входа
+├── CONTRIBUTING.md           # Как вносить вклад
+├── LICENSE                   # CC BY-SA 4.0
 ├── docs/                     # Подробная документация
+│   ├── README.md            # ← индекс docs
 │   ├── guides/              # Пошаговые руководства
 │   ├── tutorials/           # Учебные материалы
 │   ├── reference/           # Справочник по командам
-│   └── workflows/           # Описание рабочих процессов
-└── examples/                 # Примеры и сценарии использования
+│   ├── workflows/           # Рабочие процессы
+└── examples/                 # Готовые сценарии
 ```
 
-> **💡 Совет:** Если вы хотите добавить перевод этого README на другой язык, создайте файл `README-<lang>.md` и добавьте ссылку на него в шапке.
+> **💡 Совет:** если хотите добавить перевод README на другой язык, создайте `README-<lang>.md` и добавьте ссылку в шапке.
 
 ---
 
